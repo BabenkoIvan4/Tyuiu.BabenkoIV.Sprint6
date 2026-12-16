@@ -1,4 +1,5 @@
-﻿using tyuiu.cources.programming.interfaces.Sprint6;
+﻿using System;
+using tyuiu.cources.programming.interfaces.Sprint6;
 
 namespace Tyuiu.BabenkoIV.Sprint6.Task2.V14.Lib
 {
@@ -13,18 +14,7 @@ namespace Tyuiu.BabenkoIV.Sprint6.Task2.V14.Lib
             for (int x = startValue; x <= stopValue; x++)
             {
                 double denominator = 2 * x - 0.5;
-                double result;
-
-                // Проверка деления на ноль
-                if (denominator == 0)
-                {
-                    result = 0;
-                }
-                else
-                {
-                    result = 5 - 3 * x + (1 + Math.Sin(x)) / denominator;
-                }
-
+                double result = (denominator == 0) ? 0 : 5 - 3 * x + (1 + Math.Sin(x)) / denominator;
                 valueArray[count] = Math.Round(result, 2);
                 count++;
             }
