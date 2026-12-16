@@ -7,10 +7,8 @@ namespace Tyuiu.BabenkoIV.Sprint6.Task0.V14.Lib
     {
         public double Calculate(int x)
         {
-            // ВНИМАНИЕ: тут формула для примера.
-            // Замени на свою формулу 14 варианта, если она другая!
-            double result = (3 * Math.Pow(x, 2) + 2) / (4 * x - 1);
-            return result;
+            double result = Math.Pow(1 - x, 2) / (-3 * x);
+            return Math.Round(result, 3);
         }
     }
 }
