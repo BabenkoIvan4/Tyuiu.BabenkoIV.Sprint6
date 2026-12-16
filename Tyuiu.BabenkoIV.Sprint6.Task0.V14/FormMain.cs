@@ -7,6 +7,10 @@ namespace Tyuiu.BabenkoIV.Sprint6.Task0.V14
     public partial class FormMain : Form
     {
         DataService ds = new DataService();
+        private void pictureBoxFormula_Click(object sender, EventArgs e)
+        {
+            // пустой обработчик, чтобы компилятор не ругался
+        }
 
         public FormMain()
         {
