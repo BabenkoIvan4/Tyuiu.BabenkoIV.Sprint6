@@ -15,58 +15,65 @@
 
         private void InitializeComponent()
         {
-            this.pictureBoxPhoto = new System.Windows.Forms.PictureBox();
-            this.labelInfo = new System.Windows.Forms.Label();
-            this.buttonOk = new System.Windows.Forms.Button();
-            ((System.ComponentModel.ISupportInitialize)(this.pictureBoxPhoto)).BeginInit();
-            this.SuspendLayout();
+            System.ComponentModel.ComponentResourceManager resources = new System.ComponentModel.ComponentResourceManager(typeof(FormAbout));
+            pictureBoxPhoto = new PictureBox();
+            labelInfo = new Label();
+            buttonOk = new Button();
+            ((System.ComponentModel.ISupportInitialize)pictureBoxPhoto).BeginInit();
+            SuspendLayout();
             // 
             // pictureBoxPhoto
             // 
-            this.pictureBoxPhoto.BorderStyle = System.Windows.Forms.BorderStyle.FixedSingle;
-            this.pictureBoxPhoto.Location = new System.Drawing.Point(12, 12);
-            this.pictureBoxPhoto.Name = "pictureBoxPhoto";
-            this.pictureBoxPhoto.Size = new System.Drawing.Size(140, 180);
-            this.pictureBoxPhoto.SizeMode = System.Windows.Forms.PictureBoxSizeMode.Zoom;
-            this.pictureBoxPhoto.TabIndex = 0;
-            this.pictureBoxPhoto.TabStop = false;
+            pictureBoxPhoto.BorderStyle = BorderStyle.FixedSingle;
+            pictureBoxPhoto.Image = (Image)resources.GetObject("pictureBoxPhoto.Image");
+            pictureBoxPhoto.Location = new Point(23, 23);
+            pictureBoxPhoto.Margin = new Padding(5, 6, 5, 6);
+            pictureBoxPhoto.Name = "pictureBoxPhoto";
+            pictureBoxPhoto.Size = new Size(232, 309);
+            pictureBoxPhoto.SizeMode = PictureBoxSizeMode.Zoom;
+            pictureBoxPhoto.TabIndex = 0;
+            pictureBoxPhoto.TabStop = false;
             // 
             // labelInfo
             // 
-            this.labelInfo.AutoSize = true;
-            this.labelInfo.Location = new System.Drawing.Point(170, 12);
-            this.labelInfo.Name = "labelInfo";
-            this.labelInfo.Size = new System.Drawing.Size(340, 170);
-            this.labelInfo.TabIndex = 1;
-            this.labelInfo.Text = "Разработчик: Бабенко И.В.\r\nГруппа: АСОиУБ-26-1\r\n\r\nПрограмма разработана в рамках изучения языка C#\r\n\r\nТюменский индустриальный университет (с) 2023\r\nВысшая школа цифровых технологий (с) 2023\r\n\r\nВнутреннее имя: Tyuiu.BabenkoIV.Sprint6.Task6.V26";
+            labelInfo.AutoSize = true;
+            labelInfo.Location = new Point(283, 23);
+            labelInfo.Margin = new Padding(5, 0, 5, 0);
+            labelInfo.Name = "labelInfo";
+            labelInfo.Size = new Size(457, 225);
+            labelInfo.TabIndex = 1;
+            labelInfo.Text = resources.GetString("labelInfo.Text");
+            labelInfo.Click += labelInfo_Click;
             // 
             // buttonOk
             // 
-            this.buttonOk.Location = new System.Drawing.Point(430, 195);
-            this.buttonOk.Name = "buttonOk";
-            this.buttonOk.Size = new System.Drawing.Size(80, 25);
-            this.buttonOk.TabIndex = 2;
-            this.buttonOk.Text = "Ok";
-            this.buttonOk.UseVisualStyleBackColor = true;
-            this.buttonOk.Click += new System.EventHandler(this.buttonOk_Click);
+            buttonOk.Location = new Point(717, 375);
+            buttonOk.Margin = new Padding(5, 6, 5, 6);
+            buttonOk.Name = "buttonOk";
+            buttonOk.Size = new Size(133, 48);
+            buttonOk.TabIndex = 2;
+            buttonOk.Text = "Ok";
+            buttonOk.UseVisualStyleBackColor = true;
+            buttonOk.Click += buttonOk_Click;
             // 
             // FormAbout
             // 
-            this.AutoScaleDimensions = new System.Drawing.SizeF(6F, 13F);
-            this.AutoScaleMode = System.Windows.Forms.AutoScaleMode.Font;
-            this.ClientSize = new System.Drawing.Size(530, 230);
-            this.Controls.Add(this.buttonOk);
-            this.Controls.Add(this.labelInfo);
-            this.Controls.Add(this.pictureBoxPhoto);
-            this.FormBorderStyle = System.Windows.Forms.FormBorderStyle.FixedDialog;
-            this.MaximizeBox = false;
-            this.MinimizeBox = false;
-            this.Name = "FormAbout";
-            this.StartPosition = System.Windows.Forms.FormStartPosition.CenterParent;
-            this.Text = "О программе";
-            ((System.ComponentModel.ISupportInitialize)(this.pictureBoxPhoto)).EndInit();
-            this.ResumeLayout(false);
-            this.PerformLayout();
+            AutoScaleDimensions = new SizeF(10F, 25F);
+            AutoScaleMode = AutoScaleMode.Font;
+            ClientSize = new Size(883, 442);
+            Controls.Add(buttonOk);
+            Controls.Add(labelInfo);
+            Controls.Add(pictureBoxPhoto);
+            FormBorderStyle = FormBorderStyle.FixedDialog;
+            Margin = new Padding(5, 6, 5, 6);
+            MaximizeBox = false;
+            MinimizeBox = false;
+            Name = "FormAbout";
+            StartPosition = FormStartPosition.CenterParent;
+            Text = "О программе";
+            ((System.ComponentModel.ISupportInitialize)pictureBoxPhoto).EndInit();
+            ResumeLayout(false);
+            PerformLayout();
         }
 
         private System.Windows.Forms.PictureBox pictureBoxPhoto;

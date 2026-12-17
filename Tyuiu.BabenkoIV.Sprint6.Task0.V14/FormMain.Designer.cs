@@ -66,7 +66,7 @@
             pictureBoxFormula.SizeMode = PictureBoxSizeMode.CenterImage;
             pictureBoxFormula.TabIndex = 0;
             pictureBoxFormula.TabStop = false;
-            pictureBoxFormula.Click += this.pictureBoxFormula_Click;
+            pictureBoxFormula.Click += pictureBoxFormula_Click;
             // 
             // groupBoxInput
             // 
@@ -98,6 +98,7 @@
             textBoxVarX.Name = "textBoxVarX";
             textBoxVarX.Size = new Size(197, 31);
             textBoxVarX.TabIndex = 1;
+            textBoxVarX.TextChanged += this.textBoxVarX_TextChanged;
             // 
             // groupBoxOutput
             // 
