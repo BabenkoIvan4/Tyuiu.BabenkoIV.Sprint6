@@ -8,24 +8,22 @@ namespace Tyuiu.BabenkoIV.Sprint6.Task3.V23.Lib
         public int[,] Calculate(int[,] matrix)
         {
             int rows = matrix.GetLength(0);
-            int cols = matrix.GetLength(1);
             int[,] result = (int[,])matrix.Clone();
 
-            // Сортировка строк по возрастанию элементов второго столбца (индекс 1)
-            for (int i = 0; i < rows - 1; i++)
+            // Извлекаем значения второго столбца (индекс 1)
+            int[] secondColumn = new int[rows];
+            for (int i = 0; i < rows; i++)
             {
-                for (int j = i + 1; j < rows; j++)
-                {
-                    if (result[j, 1] < result[i, 1])
-                    {
-                        for (int k = 0; k < cols; k++)
-                        {
-                            int temp = result[i, k];
-                            result[i, k] = result[j, k];
-                            result[j, k] = temp;
-                        }
-                    }
-                }
+                secondColumn[i] = result[i, 1];
+            }
+
+            // Сортируем значения второго столбца по возрастанию
+            Array.Sort(secondColumn);
+
+            // Записываем отсортированные значения обратно во второй столбец
+            for (int i = 0; i < rows; i++)
+            {
+                result[i, 1] = secondColumn[i];
             }
 
             return result;
